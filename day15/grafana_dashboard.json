@@ -1,0 +1,13 @@
+{
+  "title": "Track 9 Day 15 Frontier Evidence",
+  "uid": "t9-d15-evidence",
+  "schemaVersion": 39,
+  "version": 1,
+  "tags": ["track9", "day15"],
+  "timezone": "utc",
+  "panels": [
+    {"id": 1, "type": "stat", "title": "Kuwait air temp degC", "targets": [{"refId": "A"}], "gridPos": {"h": 8, "w": 8, "x": 0, "y": 0}},
+    {"id": 2, "type": "stat", "title": "Bahrain wave height m", "targets": [{"refId": "A"}], "gridPos": {"h": 8, "w": 8, "x": 8, "y": 0}},
+    {"id": 3, "type": "stat", "title": "Monaco EUR/USD", "targets": [{"refId": "A"}], "gridPos": {"h": 8, "w": 8, "x": 16, "y": 0}}
+  ]
+}
