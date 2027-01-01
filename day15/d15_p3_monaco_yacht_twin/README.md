@@ -3,7 +3,7 @@
 Country: Monaco. Currency: EUR (pricing below).
 
 ## 3-Industry Fusion (locked list, 2 domains)
-- 11. Yacht / Car-Yacht Deal (Marine, Luxury, Travel)
+- 11. Yacht / Car-Yacht Dealing (Marine, Luxury, Travel)
 - 44. Spatial Digital Twins (AI, Digital, Frontier)
 - 54. Growth / Revenue Analytics (AI, Digital, Frontier)
 
