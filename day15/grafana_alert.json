@@ -1,0 +1,17 @@
+{
+  "alert": {
+    "title": "Track 9 Day 15 frontier threshold",
+    "ruleGroup": "t9_day15",
+    "folderUid": "general",
+    "condition": "C",
+    "data": [
+      {"refId": "A", "relativeTimeRange": {"from": 600, "to": 0}},
+      {"refId": "C", "type": "threshold", "expression": "A"}
+    ],
+    "noDataState": "NoData",
+    "execErrState": "Alerting",
+    "for": "5m",
+    "labels": {"track": "9", "day": "15"},
+    "annotations": {"summary": "Day 15 live reading outside band"}
+  }
+}
